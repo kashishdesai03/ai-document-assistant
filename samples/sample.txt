@@ -1,0 +1,5 @@
+Sample Policy Document
+
+Refunds are issued within 30 days of purchase when eligible.
+You can cancel anytime from the billing portal.
+PDF and text files are supported in this demo.
